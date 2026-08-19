@@ -1,0 +1,10 @@
+page_name: Gold Weight
+page_description: Set the weight of your purse.
+
+settings_groupName: Settings
+settings_groupDesc: Settings changes take effect only after a full game reload.
+coinWeight_name: Coin Weight
+coinWeight_desc: |
+  Vanilla tooltips only show two decimal places, so the values below 0.01 will make them appear slightly incorrectly.
+  
+  Set it to -1 to disable the mod.

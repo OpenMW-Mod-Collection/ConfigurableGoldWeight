@@ -1,0 +1,2 @@
+MENU: scripts/ConfigurableGoldWeight/settingsMenu.lua
+LOAD: scripts/ConfigurableGoldWeight/load.lua
