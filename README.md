@@ -2,7 +2,7 @@
 
 To buy a whole Empire now, you'll need to be able to carry at least one city on your shoulders.
 
-*For an MWSE alternative, check out [Worth its Weight](https://www.nexusmods.com/morrowind/mods/48070) by JaceyS*
+*For an MWSE alternative, check out [Worth its Weight](https://www.nexusmods.com/morrowind/mods/48070) by JaceyS.*
 
 Since you're here, you probably already know what you're in for: less gold on hand, more in reserves.
 
