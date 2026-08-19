@@ -19,7 +19,7 @@ local coins = {
 return {
     engineHandlers = {
         onContentFilesLoaded = function()
-            local coinWeight = settings:get("coinWeight")
+            local coinWeight = settings:get("coinWeight") or 0.01
             if coinWeight < 0 then
                 return
             end
