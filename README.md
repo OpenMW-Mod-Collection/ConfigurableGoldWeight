@@ -15,7 +15,7 @@ Affects:
 Differences from [Gold Weight - (OpenMW)](https://www.nexusmods.com/morrowind/mods/51435):
 
 - It's configurable in-game. One plugin to rule them all!
-- You no longer need to install a separate plugin to disable the mod. Now you just disable the plugin and forget about it.
+- Yeah, that's it
 
 ## Recommended Mods
 
